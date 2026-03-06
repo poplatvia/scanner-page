@@ -1,0 +1,42 @@
+section {
+    width: 100%;
+}
+
+@font-face {
+    font-family: 'minecraft';
+    src: url('../fonts/Monocraft.ttf') format('truetype');
+}
+
+.text-white {
+    color: #FFFFFF;
+}
+
+.text-white:hover {
+    color: #DDDDDD;
+}
+
+body {
+    background-color: #551122;
+    font-family: 'minecraft', monospace;
+}
+
+a {
+    color: #FFAAFF
+}
+
+a:hover {
+    color: #000000;
+}
+
+craftcode {
+    background-color: #333333;
+    color: #FFAAFF;
+    padding: 2px 4px;
+    border-radius: 4px;
+}
+
+.logo {
+    display: block;
+    margin: 20px auto;
+    width: 350px;
+}

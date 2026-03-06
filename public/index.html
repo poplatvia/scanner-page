@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <title>CraftProbe</title>
+
+    <link rel="stylesheet" href="/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/book.css" />
+    <link rel="stylesheet" href="/css/popup.css" />
+
+    <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
+</head>
+
+<body class="background">
+
+    <br>
+    <br>
+    <br>
+    <div class="container flex">
+        <h1 class="text-white text-center">Your server has been scanned!</h1>
+    </div>
+
+    <img src="/images/latviacube.png" alt="logo" class="logo" />
+
+    <div class="container flex">
+        <h3 class="text-white text-center">To request exclusion from future scanning,</h3>
+        <p class="text-white text-center">
+            please email
+            <a href="mailto:craftprobe@gmail.com">craftprobe@gmail.com</a> with the subject line
+            <strong>Blacklist Request</strong>. Your email must include the following:
+        </p>
+        <ul class="text-white">
+            <li><strong>IP address or CIDR range</strong> you wish to exclude (e.g. <craftcode>203.0.113.42</craftcode> or
+                <craftcode>203.0.113.0/24</craftcode>)</li>
+            <li><strong>Proof of ownership</strong> — a WHOIS record, hosting provider screenshot, or similar showing
+                the IP is assigned to you or your organization</li>
+        </ul>
+        <p class="text-white text-center">
+            Requests are reviewed manually and processed quickly.
+            Exclusions are permanent.
+        </p>
+
+        <br>
+        <br>
+        <br>
+
+        <h1 class="text-white text-center">But wait!</h1>
+        <p class="text-white text-center">
+            This scanner helps protect Minecraft servers by raising awareness of Minecraft's whitelist.
+        </p>
+        <br>
+        <p class="text-white text-center">
+            If you're an <strong>individual server owner</strong>, you can read more about turning on whitelist <a href="https://craftprobe.lv/whitelist.html" class="text-white">here</a>.
+        </p>
+        <br>
+        <p class="text-white text-center">
+            If you're a <strong>Minecraft hosting provider</strong>, I strongly encourage you to make whitelist the default for all new servers. This is a simple step that can prevent your customers from unwanted intruders on their servers, and it can be easily reversed if they want to allow public access.
+        </p>
+        <br>
+        <br>
+        <p class="text-white text-center">
+            Main CraftProbe website: <a href="https://craftprobe.lv">https://craftprobe.lv</a>
+        </p>
+    </div>
+
+    <script src="js/main.js"></script>
+    <div id="app"></div>
+    <script>
+        Elm.Main.init({
+            node: document.getElementById("app")
+        });
+    </script>
+
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <!-- Bootstrap JS for dropdown functionality -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
